@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.1.2](https://github.com/jabrown93/ci/compare/conventional-commits-v1.1.1...conventional-commits-v1.1.2) (2026-11-30)
+
+
+### Bug Fixes
+
+* **dev-deps:** update amannn/action-semantic-pull-request action to v6.1.4 ([3ed0817](https://github.com/jabrown93/ci/commit/3ed08170fcad3cbeea65eab0f3c70e8ebf60d052))
+
 ## [1.1.1](https://github.com/jabrown93/ci/compare/conventional-commits-v1.1.0...conventional-commits-v1.1.1) (2026-11-09)
 
 
