@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.0.7](https://github.com/jabrown93/ci/compare/docker-image-v1.0.6...docker-image-v1.0.7) (2026-11-30)
+
+
+### Bug Fixes
+
+* **dev-deps:** update anchore/sbom-action action to v0.24.4 ([6a7cba4](https://github.com/jabrown93/ci/commit/6a7cba4b8c953a815990c245e2f935ccfbacfbad))
+* **dev-deps:** update dependency sigstore/cosign to v3.1.6 ([5ca6f2f](https://github.com/jabrown93/ci/commit/5ca6f2f7c672f09706ff3390ff7cd343c7dff675))
+
 ## [1.0.6](https://github.com/jabrown93/ci/compare/docker-image-v1.0.5...docker-image-v1.0.6) (2026-11-09)
 
 
