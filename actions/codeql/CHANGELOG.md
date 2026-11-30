@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.18](https://github.com/jabrown93/ci/compare/codeql-v1.0.17...codeql-v1.0.18) (2026-11-30)
+
+
+### Bug Fixes
+
+* **dev-deps:** update github/codeql-action action to v4.39.5 ([f35b708](https://github.com/jabrown93/ci/commit/f35b708f276cb8e2ee4bd72c69f3e6e8c95b5bee))
+
 ## [1.0.17](https://github.com/jabrown93/ci/compare/codeql-v1.0.16...codeql-v1.0.17) (2026-11-25)
 
 
