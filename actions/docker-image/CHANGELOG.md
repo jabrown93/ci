@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.8](https://github.com/jabrown93/ci/compare/docker-image-v1.0.7...docker-image-v1.0.8) (2026-11-30)
+
+
+### Bug Fixes
+
+* **dev-deps:** update sigstore/cosign-installer action to v4.1.4 ([ac1afbd](https://github.com/jabrown93/ci/commit/ac1afbd2673d68dbf863570bd17fcbc81831c70c))
+
 ## [1.0.7](https://github.com/jabrown93/ci/compare/docker-image-v1.0.6...docker-image-v1.0.7) (2026-11-30)
 
 
