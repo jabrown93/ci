@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.2.8](https://github.com/jabrown93/ci/compare/generate-sbom-v1.2.7...generate-sbom-v1.2.8) (2026-12-01)
+
+
+### Bug Fixes
+
+* **dev-deps:** update anchore/sbom-action action to v0.24.4 ([6a7cba4](https://github.com/jabrown93/ci/commit/6a7cba4b8c953a815990c245e2f935ccfbacfbad))
+
 ## [1.2.7](https://github.com/jabrown93/ci/compare/generate-sbom-v1.2.6...generate-sbom-v1.2.7) (2026-11-23)
 
 
