@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.2.9](https://github.com/jabrown93/ci/compare/generate-sbom-v1.2.8...generate-sbom-v1.2.9) (2026-12-07)
+
+
+### Bug Fixes
+
+* **dev-deps:** update actions/setup-node action to v7.2.0 ([8f4d156](https://github.com/jabrown93/ci/commit/8f4d1562d4b953bfd558e766b7b0043475049083))
+
 ## [1.2.8](https://github.com/jabrown93/ci/compare/generate-sbom-v1.2.7...generate-sbom-v1.2.8) (2026-12-01)
 
 
