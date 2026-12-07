@@ -1,6 +1,6 @@
 {
   ".github/workflows": "3.0.11",
-  "actions/generate-sbom": "1.2.8",
+  "actions/generate-sbom": "1.2.9",
   "actions/node-build": "1.0.5",
   "actions/codeql": "1.0.18",
   "actions/fossa": "1.0.0",
