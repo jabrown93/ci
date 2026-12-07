@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.5](https://github.com/jabrown93/ci/compare/node-build-v1.0.4...node-build-v1.0.5) (2026-12-07)
+
+
+### Bug Fixes
+
+* **dev-deps:** update actions/setup-node action to v7.2.0 ([8f4d156](https://github.com/jabrown93/ci/commit/8f4d1562d4b953bfd558e766b7b0043475049083))
+
 ## [1.0.4](https://github.com/jabrown93/ci/compare/node-build-v1.0.3...node-build-v1.0.4) (2026-10-13)
 
 
