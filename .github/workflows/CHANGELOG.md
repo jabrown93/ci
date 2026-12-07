@@ -1,5 +1,12 @@
 # Changelog
 
+## [3.0.11](https://github.com/jabrown93/ci/compare/workflows-v3.0.10...workflows-v3.0.11) (2026-12-07)
+
+
+### Bug Fixes
+
+* **dev-deps:** update actions/setup-node action to v7.2.0 ([8f4d156](https://github.com/jabrown93/ci/commit/8f4d1562d4b953bfd558e766b7b0043475049083))
+
 ## [3.0.10](https://github.com/jabrown93/ci/compare/workflows-v3.0.9...workflows-v3.0.10) (2026-11-25)
 
 
