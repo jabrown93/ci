@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.33](https://github.com/jabrown93/ci/compare/claude-review-v1.0.32...claude-review-v1.0.33) (2026-12-14)
+
+
+### Bug Fixes
+
+* **dev-deps:** update anthropics/claude-code-action action to v1.0.296 ([7e6b7fd](https://github.com/jabrown93/ci/commit/7e6b7fd3fa27a7ce92bb94179f7c534dfcd65498))
+
 ## [1.0.32](https://github.com/jabrown93/ci/compare/claude-review-v1.0.31...claude-review-v1.0.32) (2026-12-07)
 
 
