@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.9](https://github.com/jabrown93/ci/compare/docker-image-v1.0.8...docker-image-v1.0.9) (2026-12-21)
+
+
+### Bug Fixes
+
+* **dev-deps:** update dependency sigstore/cosign to v3.1.7 ([f0c95f3](https://github.com/jabrown93/ci/commit/f0c95f329f17e3dbfd690a1dee49f01f246ea607))
+
 ## [1.0.8](https://github.com/jabrown93/ci/compare/docker-image-v1.0.7...docker-image-v1.0.8) (2026-11-30)
 
 
