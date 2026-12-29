@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.1.3](https://github.com/jabrown93/ci/compare/merge-back-v1.1.2...merge-back-v1.1.3) (2026-12-28)
+
+
+### Bug Fixes
+
+* **dev-deps:** update actions/create-github-app-token action to v3.5.0 ([983315a](https://github.com/jabrown93/ci/commit/983315a8aee56625187492e68f9436a4b35c9c1f))
+
 ## [1.1.2](https://github.com/jabrown93/ci/compare/merge-back-v1.1.1...merge-back-v1.1.2) (2026-11-25)
 
 
