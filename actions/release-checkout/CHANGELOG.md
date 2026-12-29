@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.4](https://github.com/jabrown93/ci/compare/release-checkout-v1.0.3...release-checkout-v1.0.4) (2026-12-28)
+
+
+### Bug Fixes
+
+* **dev-deps:** update actions/create-github-app-token action to v3.5.0 ([983315a](https://github.com/jabrown93/ci/commit/983315a8aee56625187492e68f9436a4b35c9c1f))
+
 ## [1.0.3](https://github.com/jabrown93/ci/compare/release-checkout-v1.0.2...release-checkout-v1.0.3) (2026-11-25)
 
 
